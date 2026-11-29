@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+      <h3>Table réservée avec succès !</h3>
+      <p id="p"></p>
+      <button> <a href="reservation.html">Faire une autre réservation</a></button>
+       <button> <a href="index.html">retourner a la page principale</a></button>
+       <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+  background-color: #FAF7F2;
+  color: #2C1E16;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 32px 24px;
+}
+
+h3 {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #2C1E16;
+  margin-bottom: 12px;
+}
+
+h3::before {
+  content: "✓";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 20px;
+  background-color: #E3EDE6;
+  color: #5C7263;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  border-radius: 50%;
+}
+
+#p {
+  color: #66584E;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  max-width: 480px;
+  margin-bottom: 28px;
+}
+
+button {
+  background: none;
+  border: none;
+  margin: 6px;
+}
+
+button a {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: 10px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+button:first-of-type a {
+  background-color: #5C7263;
+  color: #FFFFFF;
+}
+
+button:first-of-type a:hover {
+  background-color: #475A4D;
+  transform: translateY(-1px);
+}
+
+button:last-of-type a {
+  background-color: #FFFFFF;
+  color: #2C1E16;
+  border: 1.5px solid #E5DFD5;
+}
+
+button:last-of-type a:hover {
+  border-color: #2C1E16;
+  background-color: #EFECE6;
+}
+       </style>
+</body>
+</html>
